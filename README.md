@@ -1,29 +1,22 @@
-# Glass-website
+# Glass
 
-A small, static shoe-shop landing page built with plain HTML and CSS. The page presents a shop-themed hero area with a shoe image and category navigation. The repository contains only the page, its stylesheet, and the image asset; it does not include a configured storefront or application framework.
+A shoe-shop landing page, made to practise a frosted, translucent panel over a dark background.
 
-## Confirmed features
+## What it does
 
-- A navigation bar labeled **Shop** with links labeled **Home**, **Men**, **Woman**, and **Kids**.
-- A promotional heading and placeholder Lorem Ipsum paragraph.
-- A shoe image displayed alongside the text.
-- CSS styling with a dark gradient background, translucent rounded content panel, decorative blue circular shape, and hover styling for navigation links.
-- Responsive CSS adjustments for narrower viewports, including a vertically stacked content/navigation layout below 950px.
+- A top bar with the shop name and Home, Men, Woman and Kids links.
+- A heading, a short paragraph and a shoe image inside the frosted panel, with a decorative blue shape behind it.
+- A dark gradient background, and hover styling on the navigation links.
+- The content stacks vertically on narrow screens.
 
-The navigation anchors do not specify destination pages, and the page contains no visible shopping, cart, or checkout behavior.
+## Built with
 
-## Technologies and assets
+HTML and CSS only. No JavaScript.
 
-- HTML (`index.htm`)
-- CSS (`css/style.css`)
-- PNG image asset (`image/shoes.png`)
+## How to run it
 
-No JavaScript, framework, package manifest, build configuration, or backend is present in the inspected project files.
+Open `index.htm` in a browser.
 
-## Run locally
+## Note
 
-This is a static page and requires no build step based on the files in this repository. Open `index.htm` in a web browser. It loads the stylesheet and shoe image using relative paths, so keep the existing `css/` and `image/` directories alongside the HTML file.
-
-## Notes
-
-The document title is `Abdulrahman Nader`, while the visible page content is shop-themed. The promotional paragraph is placeholder text. No external service or deployment URL is specified in the project files.
+The navigation links and the paragraph are placeholders. This is a design exercise, not a shop.
